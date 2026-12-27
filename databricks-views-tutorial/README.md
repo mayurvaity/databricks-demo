@@ -55,9 +55,9 @@ Create an employee table with sample data before executing the view examples.
 
 Execute the three files in the following order:
 
-1. `01_regular_views.sql`
-2. `02_temporary_views.sql`
-3. `03_global_temporary_views.sql`
+1. `01_regular_views.ipynb`
+2. `02_temporary_views.ipynb`
+3. `03_global_temporary_views.ipynb`
 
 ## 💻 Technologies Used
 
