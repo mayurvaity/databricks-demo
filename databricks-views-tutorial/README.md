@@ -8,7 +8,7 @@ The objective is to understand how views work, their scope and lifetime, and whe
 
 I've written a detailed article explaining the concepts covered in this repository.
 
-**[Understanding Views in Databricks: Regular, Temporary and Global Temporary Views](YOUR_MEDIUM_ARTICLE_URL)**
+**[Understanding Views in Databricks: Regular, Temporary and Global Temporary Views](https://medium.com/@mayurmvaity1/understanding-views-in-databricks-regular-temporary-and-global-temporary-views-66b924a05522?postPublishedType=repub)**
 
 ## 📚 Topics Covered
 
